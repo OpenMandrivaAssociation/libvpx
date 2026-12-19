@@ -8,7 +8,7 @@
 Summary:	VP8/9 Video Codec SDK
 Name:		libvpx
 Version:	1.17.0
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Libraries
 Url:		https://www.webmproject.org/tools/#libvpx-sdk
